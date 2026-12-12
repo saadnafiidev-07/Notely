@@ -44,12 +44,6 @@ A clean, private note-taking web app built with plain HTML, CSS, JavaScript, PHP
 - Apache, Nginx, or the PHP built-in server
 
 ## Getting started
-
-```bash
-git clone https://github.com/your-username/notely.git
-cd notely
-```
-
 1. Import `database.sql` with phpMyAdmin (or `mysql -u root -p < database.sql`).
 2. Copy `php/config.example.php` to `php/config.php` and set your database credentials.
 3. Put the folder in your web root (XAMPP: `htdocs/notely`) and open `http://localhost/notely/`.
