@@ -1,0 +1,149 @@
+/* Responsive styles: tablet, mobile and small mobile breakpoints. */
+@media (max-width: 1100px) {
+  .overview-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .focus-card {
+    grid-column: 1 / -1;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+    padding-top: 56px;
+  }
+
+  .hero-preview {
+    transform: none;
+    max-width: 640px;
+    animation-name: rise;
+  }
+
+  .feature-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 900px) {
+  .mobile-only {
+    display: inline-grid !important;
+  }
+
+  .desktop-only {
+    display: none !important;
+  }
+
+  .sidebar {
+    transform: translateX(-100%);
+    box-shadow: var(--shadow-lg);
+  }
+
+  .sidebar-open .sidebar {
+    transform: none;
+  }
+
+  .sidebar-open .sidebar-backdrop {
+    display: block;
+    position: fixed;
+    inset: 0;
+    z-index: 45;
+    background: rgba(20, 24, 26, 0.45);
+  }
+
+  .main {
+    margin-left: 0;
+  }
+
+  .topbar {
+    padding: 0 16px;
+  }
+
+  .content {
+    padding: 28px 18px 60px;
+  }
+
+  .settings-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .settings-tabs {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .pub-links {
+    display: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .toasts {
+    right: 16px;
+    bottom: 16px;
+  }
+
+  .danger-zone {
+    flex-wrap: wrap;
+  }
+
+  .field-row {
+    grid-template-columns: 1fr;
+  }
+
+  .heading-icon {
+    display: none;
+  }
+
+  .overview-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .feature-grid,
+  .steps {
+    grid-template-columns: 1fr;
+  }
+
+  .notes-grid.mini {
+    grid-template-columns: 1fr;
+  }
+
+  .notes-grid.mini .note-card:nth-child(2) {
+    display: none;
+  }
+
+  .editor-meta,
+  .editor-body {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .editor-page {
+    padding: 24px 14px 50px;
+  }
+
+  .settings-panel {
+    padding: 22px 18px;
+  }
+
+  .setting-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .danger-zone,
+  .security-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .auth-card {
+    padding: 30px 22px;
+  }
+
+  .pub-actions .btn-ghost {
+    display: none;
+  }
+
+  .hero-sub {
+    font-size: 16px;
+  }
+}
